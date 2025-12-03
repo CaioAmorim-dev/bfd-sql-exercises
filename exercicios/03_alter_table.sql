@@ -1,0 +1,2 @@
+ALTER TABLE alunos
+ADD COLUMN email TEXT;
